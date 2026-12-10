@@ -78,7 +78,7 @@
   function unlockView(message = '') {
     const dialog = element();
     dialog.innerHTML = `<section class="admin-log-card admin-unlock-card">
-      <header><div><span>R KALKYLE</span><h2>Logg</h2></div><button type="button" data-admin-close aria-label="Lukk">&times;</button></header>
+      <header><div><span>R-KALKYLE</span><h2>Logg</h2></div><button type="button" data-admin-close aria-label="Lukk">&times;</button></header>
       <p>Oppgi adminkode for å åpne aktivitetsloggen.</p>
       <label>Adminkode<input id="adminLogPassword" type="password" autocomplete="current-password" enterkeyhint="done"></label>
       <p id="adminLogError" class="admin-log-error">${escapeHtml(message)}</p>
@@ -118,7 +118,7 @@
   async function panelView() {
     const dialog = element();
     dialog.innerHTML = `<section class="admin-log-card">
-      <header><div><span>R KALKYLE</span><h2>Logg</h2></div><button type="button" data-admin-close aria-label="Lukk">&times;</button></header>
+      <header><div><span>R-KALKYLE</span><h2>Logg</h2></div><button type="button" data-admin-close aria-label="Lukk">&times;</button></header>
       <div id="adminLogContent" class="admin-log-content"><p class="admin-loading">Henter data …</p></div>
       <button id="adminLogLock" type="button" class="admin-secondary">Lås adminpanel</button>
     </section>`;

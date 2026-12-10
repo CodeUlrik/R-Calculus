@@ -673,7 +673,7 @@ export default {
         const message = await env.DB.prepare(`
           SELECT body FROM push_notification_messages WHERE user_email = ?
         `).bind(pushRecipient).first();
-        return json({ title: 'R Kalkyle', body: message?.body || 'Det er gjort en endring i R Kalkyle.' });
+        return json({ title: 'R-Kalkyle', body: message?.body || 'Det er gjort en endring i R-Kalkyle.' });
       } catch (_) { return error('Kunne ikke hente siste varsel.', 500); }
     }
 

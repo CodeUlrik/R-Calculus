@@ -26,7 +26,7 @@ globalThis.CatalogNavigation = {
       const title = root.querySelector('.view-title');
       const path = root.querySelector('.path');
       if (title) title.textContent = 'Kategorier';
-      if (path) path.textContent = 'R Kalkyle / Kategorier';
+      if (path) path.textContent = 'R-Kalkyle / Kategorier';
       const view = root.querySelector('.app-view');
       if (view && !root.querySelector('#openRates')) {
         const rates = document.createElement('button');

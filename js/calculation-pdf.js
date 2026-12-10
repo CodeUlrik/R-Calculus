@@ -38,7 +38,7 @@
     const finish = () => { pages.push(stream.join('\n')); stream = []; y = 790; };
     const title = () => {
       if (brand) stream.push('q 114 0 0 42 439 751 cm /RumagLogo Do Q'); else fallbackLogo(stream);
-      text(stream, 'F2', 22, margin, y, 'R Kalkyle - Materialkostnad'); y -= 25;
+      text(stream, 'F2', 22, margin, y, 'R-Kalkyle - Materialkostnad'); y -= 25;
       text(stream, 'F1', 9, margin, y, 'Opprettet ' + new Date(data.createdAt || Date.now()).toLocaleString('nb-NO') + (data.author ? ' av ' + data.author : '')); y -= 24;
       stream.push('0.3 w ' + margin + ' ' + y + ' m ' + (width - margin) + ' ' + y + ' l S'); y -= 16;
       text(stream, 'F2', 8, margin, y, 'Produkt og mål'); text(stream, 'F2', 8, 375, y, 'Innkjøp'); text(stream, 'F2', 8, 470, y, 'Kunde eks. mva'); y -= 14;
@@ -63,7 +63,7 @@
     text(stream, 'F2', 12, 340, y, 'Oppsummering'); y -= 18;
     text(stream, 'F1', 10, 340, y, 'Totalpris kunde eks. mva'); text(stream, 'F2', 11, 470, y, format(data.totalExVat)); y -= 16;
     text(stream, 'F1', 10, 340, y, 'Inkl. 25 % mva'); text(stream, 'F2', 11, 470, y, format(data.totalIncVat));
-    text(stream, 'F1', 8, margin, 38, 'Laget i R Kalkyle'); finish();
+    text(stream, 'F1', 8, margin, 38, 'Laget i R-Kalkyle'); finish();
     const chunks = [], offsets = []; let length = 0;
     const add = value => { const bytes = typeof value === 'string' ? encoder.encode(value) : value; chunks.push(bytes); length += bytes.length; };
     const object = (id, value) => { offsets[id] = length; add(id + ' 0 obj\n'); (Array.isArray(value) ? value : [value]).forEach(add); add('\nendobj\n'); };
